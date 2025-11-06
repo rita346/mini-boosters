@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miniboosters Social Links</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: #fafafa;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .image-container {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      margin-top: 30px;
+    }
+
+    .main-image {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin: 30px 0 15px;
+      font-size: 20px;
+      font-weight: 600;
+      color: #111;
+      text-align: center;
+    }
+
+    .social-list {
+      width: 90%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .social-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .social-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-size: cover;
+    }
+
+    .facebook { background-image: url('https://cdn-icons-png.flaticon.com/512/124/124010.png'); }
+    .instagram { background-image: url('https://cdn-icons-png.flaticon.com/512/1384/1384063.png'); }
+    .tiktok { background-image: url('https://cdn-icons-png.flaticon.com/512/3046/3046121.png'); }
+    .whatsapp { background-image: url('https://cdn-icons-png.flaticon.com/512/733/733585.png'); }
+
+    .details {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .details .name {
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .details .sub {
+      font-size: 13px;
+      color: #777;
+    }
+
+    .arrow {
+      font-size: 20px;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <div class="image-container">
+    <img src="mini.png" alt="Chocolate Image" class="main-image" />
+  </div>
+
+  <h2>These are my social media channels</h2>
+
+  <div class="social-list">
+    <a href="https://facebook.com/miniboosters" target="_blank" class="social-card">
+      <div class="left">
+        <div class="icon facebook"></div>
+        <div class="details">
+          <span class="name">Facebook</span>
+          <span class="sub">Miniboosters</span>
+        </div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a href="https://instagram.com/miniboosters" target="_blank" class="social-card">
+      <div class="left">
+        <div class="icon instagram"></div>
+        <div class="details">
+          <span class="name">Instagram</span>
+          <span class="sub">Miniboosters</span>
+        </div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a href="https://tiktok.com/@miniboosters" target="_blank" class="social-card">
+      <div class="left">
+        <div class="icon tiktok"></div>
+        <div class="details">
+          <span class="name">TikTok</span>
+          <span class="sub">Mini boosters</span>
+        </div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+
+    <a href="https://wa.me/123456789" target="_blank" class="social-card">
+      <div class="left">
+        <div class="icon whatsapp"></div>
+        <div class="details">
+          <span class="name">WhatsApp</span>
+          <span class="sub">Mini Boosters</span>
+        </div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+  </div>
+</body>
+</html>
+
